@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "request_id": "51894234-694a-403c-ad12-628fe121a035",
+  "job_id": "12dc5389-b865-4537-b988-e3c8d59bb70d",
+  "status": "SUCCEEDED",
+  "error": null,
+  "created_at": "2026-12-07T17:03:29.426801+00:00",
+  "started_at": "2026-12-07T17:03:29.429184+00:00",
+  "finished_at": "2026-12-07T17:03:58.242318+00:00",
+  "domain": "crm",
+  "kind": "build",
+  "result": {
+    "checked_sha": "3fac53b2b52f5530e621f784134e00e83e341f53",
+    "domain": "crm",
+    "duration_ms": 28776.41,
+    "exit_code": 0,
+    "job_id": "12dc5389-b865-4537-b988-e3c8d59bb70d",
+    "kind": "build",
+    "ok": true,
+    "stderr_lines": 0,
+    "stdout_lines": 0
+  },
+  "report_path": null,
+  "report_verified": null
+}
