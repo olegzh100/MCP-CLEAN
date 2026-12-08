@@ -59,3 +59,23 @@ blanket wildcard for `crm/*` or arbitrary command execution.
 The operational queue must remain on `main` because the server reads only
 that branch. All bridge/API **source changes** belong in protected feature
 branches until verified and explicitly authorized for production deployment.
+
+
+## CRM live-release process observation (CRM-SYNC-03)
+
+The bridge source allow-lists `crm/live-release` with **exactly empty**
+`parameters: {}`. Its Job API handler lives in
+`olegzh100/multi-market-platform/apps/job_api/crm_live_release.py`.
+It reads the **production** systemd `crm-backend.service` MainPID twice,
+checks the actual Node entrypoint under `/opt/crm-runtime/backend`, hashes
+the bounded runtime code tree and rejects code or markers modified after
+the process started. It reports the deployed SHA as operational metadata,
+not as cryptographic proof that a particular Git commit produced the JS
+bytes. Database contents and secrets are never inspected. No deployment
+or service restart is permitted by this job.
+
+**Activation requires separate explicit authorization to deploy the server-side
+Job API and bridge.** Merging source code alone does not activate the job on
+the running server. Receipts must be checked for `status: SUCCEEDED`,
+`result.kind: live-release`, and the evidence flags. An isolated
+`crm/full-check.checked_sha` is never valid production evidence.
