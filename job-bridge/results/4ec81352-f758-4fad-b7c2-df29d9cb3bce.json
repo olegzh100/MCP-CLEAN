@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request_id": "4ec81352-f758-4fad-b7c2-df29d9cb3bce",
+  "job_id": null,
+  "status": "REJECTED",
+  "error": "RuntimeError: Job API unavailable: [Errno 111] Connection refused",
+  "created_at": null,
+  "started_at": null,
+  "finished_at": null,
+  "domain": null,
+  "kind": null,
+  "result": null,
+  "report_path": null,
+  "report_verified": null
+}
