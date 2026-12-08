@@ -27,6 +27,7 @@ ALLOWED = {
     ("trading", "report-processed"),
     ("trading", "report-consume"),
     ("crm", "diagnostics"),
+    ("crm", "live-release"),
     ("crm", "session-readiness"),
     ("crm", "test"),
     ("crm", "build"),
