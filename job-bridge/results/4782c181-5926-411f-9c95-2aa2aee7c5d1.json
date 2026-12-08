@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "request_id": "4782c181-5926-411f-9c95-2aa2aee7c5d1",
+  "job_id": "49a05938-67ec-46d2-b7c3-e4a3f814b527",
+  "status": "SUCCEEDED",
+  "error": null,
+  "created_at": "2026-12-08T14:52:37.029412+00:00",
+  "started_at": "2026-12-08T14:52:37.030961+00:00",
+  "finished_at": "2026-12-08T14:53:32.990155+00:00",
+  "domain": "crm",
+  "kind": "full-check",
+  "result": {
+    "checked_sha": "efb00159e4c2582e14a775cde13a99409e488814",
+    "checks": [
+      {
+        "duration_ms": 19.38,
+        "exit_code": 0,
+        "name": "git-status",
+        "stderr_lines": 0,
+        "stdout_lines": 0
+      },
+      {
+        "duration_ms": 30497.06,
+        "exit_code": 0,
+        "name": "backend-test",
+        "stderr_lines": 0,
+        "stdout_lines": 0
+      },
+      {
+        "duration_ms": 25423.97,
+        "exit_code": 0,
+        "name": "build",
+        "stderr_lines": 0,
+        "stdout_lines": 0
+      }
+    ],
+    "domain": "crm",
+    "job_id": "49a05938-67ec-46d2-b7c3-e4a3f814b527",
+    "kind": "full-check",
+    "ok": true
+  },
+  "report_path": null,
+  "report_verified": null
+}
