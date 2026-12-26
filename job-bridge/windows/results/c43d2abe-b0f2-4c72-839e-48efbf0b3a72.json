@@ -1,0 +1,11 @@
+{
+  "domain": "deploycenter",
+  "request_id": "c43d2abe-b0f2-4c72-839e-48efbf0b3a72",
+  "result": {
+    "actions_performed": [],
+    "publish_permitted": false,
+    "read_only": true
+  },
+  "schema_version": 1,
+  "status": "REJECTED"
+}
