@@ -1,0 +1,26 @@
+{
+  "domain": "deploycenter",
+  "finished_at": "2026-12-26T08:53:49.384415+00:00",
+  "kind": "status",
+  "request_id": "8a14f740-aa64-4fa2-9540-58d16667b9d1",
+  "result": {
+    "actions_performed": [],
+    "blockers": [
+      "production_sha_mismatch"
+    ],
+    "domain": "deploycenter",
+    "kind": "status",
+    "live_release_verified": true,
+    "local_source_synced": true,
+    "observation_fresh": true,
+    "preflight_pass": false,
+    "production_sha_matches": false,
+    "profile_locked": true,
+    "publish_permitted": false,
+    "read_only": true,
+    "schema_version": 1,
+    "staging_enabled": true
+  },
+  "schema_version": 1,
+  "status": "SUCCEEDED"
+}
